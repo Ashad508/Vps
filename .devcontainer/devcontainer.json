@@ -1,0 +1,8 @@
+{
+  "name": "Debian Codespace",
+  "image": "debian:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {}
+  },
+  "postCreateCommand": "apt update && apt install -y sudo curl wget git"
+}
